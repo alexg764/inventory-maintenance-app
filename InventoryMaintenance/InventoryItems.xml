@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+    <Item>
+        <ItemNo>3245649</ItemNo>
+        <Description>Agapanthus</Description>
+        <Price>7.95</Price>
+    </Item>
+    <Item>
+        <ItemNo>3762592</ItemNo>
+        <Description>Limonium</Description>
+        <Price>6.95</Price>
+    </Item>
+    <Item>
+        <ItemNo>3247008</ItemNo>
+        <Description>Super Awesome Item</Description>
+        <Price>40.00</Price>
+    </Item>
+    <Item>
+        <ItemNo>3279903</ItemNo>
+        <Description>Even Awesomer Item</Description>
+        <Price>69.69</Price>
+    </Item>
+    <Item>
+        <ItemNo>123456</ItemNo>
+        <Description>Sample Item</Description>
+        <Price>25.00</Price>
+    </Item>
+</Items>
